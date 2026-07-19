@@ -1,0 +1,229 @@
+:root {
+  --ink: #1c2a2f;
+  --paper: #f6f4ee;
+  --line: #d8d2c2;
+  --accent: #2f6f5e;
+  --accent-soft: #e4efe9;
+  --mono: #5a5347;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background: var(--paper);
+  font-family: "Georgia", "Iowan Old Style", serif;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.page-head {
+  text-align: center;
+  max-width: 520px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin: 0 0 6px 0;
+}
+
+.subhead {
+  font-family: "Courier New", monospace;
+  font-size: 0.78rem;
+  color: var(--mono);
+  letter-spacing: 0.03em;
+}
+
+/* Dropdown selector */
+.selector-wrap {
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.selector-label {
+  font-family: "Courier New", monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--mono);
+}
+
+#section-select {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: "Courier New", monospace;
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--ink) 50%),
+    linear-gradient(135deg, var(--ink) 50%, transparent 50%);
+  background-position:
+    calc(100% - 22px) center,
+    calc(100% - 16px) center;
+  background-size:
+    6px 6px,
+    6px 6px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+#section-select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Cards container */
+.cards {
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  width: 100%;
+  padding: 24px 24px 22px;
+  box-shadow: 0 1px 3px rgba(28, 42, 47, 0.06);
+}
+
+.card[hidden] {
+  display: none;
+}
+
+.card-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px 12px;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+.course-tag {
+  font-family: "Courier New", monospace;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.group-line {
+  font-size: 0.88rem;
+  color: var(--mono);
+  margin: 0 0 18px 0;
+  line-height: 1.4;
+}
+
+.group-line strong {
+  color: var(--ink);
+}
+
+.qr-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 14px;
+  background: var(--accent-soft);
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.qr-wrap canvas,
+.qr-wrap img {
+  border-radius: 2px;
+  max-width: 100%;
+  height: auto;
+}
+
+.options {
+  font-family: "Courier New", monospace;
+  font-size: 0.75rem;
+  color: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+a.direct-link {
+  display: block;
+  text-align: center;
+  background: var(--ink);
+  color: var(--paper);
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: 4px;
+  font-family: "Courier New", monospace;
+  font-size: 0.8rem;
+  word-break: break-all;
+  line-height: 1.5;
+  transition: background 0.15s ease;
+}
+
+a.direct-link:hover,
+a.direct-link:focus {
+  background: var(--accent);
+}
+
+.manual-note {
+  font-size: 0.72rem;
+  color: var(--mono);
+  text-align: center;
+  margin-top: 10px;
+  font-family: "Courier New", monospace;
+  line-height: 1.5;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  body {
+    padding: 28px 12px;
+    gap: 20px;
+  }
+  h1 {
+    font-size: 1.2rem;
+  }
+  .card {
+    padding: 18px 16px 18px;
+  }
+  .card-title {
+    font-size: 0.92rem;
+  }
+  a.direct-link {
+    font-size: 0.72rem;
+  }
+}
+
+@media (min-width: 700px) {
+  .selector-wrap,
+  .cards {
+    max-width: 520px;
+  }
+}

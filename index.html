@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Final Project Evaluation — QR Access</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="favicon.jpg" type="image/x-icon" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  </head>
+  <body>
+    <div class="page-head">
+      <h1>Final Project Evaluation Access</h1>
+      <div class="subhead">Romm James Cuya</div>
+    </div>
+
+    <div class="selector-wrap">
+      <label class="selector-label" for="section-select"
+        >Choose which evaluation to show</label
+      >
+      <select id="section-select">
+        <option value="all">Show both</option>
+        <option value="dsa">CS104 — DSA Final Project</option>
+        <option value="mobile">CS220 — Mobile Dev Final Project</option>
+      </select>
+    </div>
+
+    <div class="cards">
+      <!-- CARD 1: DSA -->
+      <div class="card" id="card-dsa">
+        <div class="card-header">
+          <span class="course-tag">CS104</span>
+          <p class="card-title">DSA Final Project Evaluation</p>
+        </div>
+        <p class="group-line">
+          <strong>Group 5</strong> — Villacorta · Cuya · Valerio · Panado ·
+          Lavoie
+        </p>
+
+        <div class="qr-wrap">
+          <div id="qr-dsa"></div>
+        </div>
+
+        <div class="options">Option 1 · Scan the QR code above</div>
+
+        <a
+          class="direct-link"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSc5I4N-7YOZR-8kHqhhnpBUHKKXIrTzs9kWDTc2G5fayZhKeg/viewform"
+          target="_blank"
+          rel="noopener"
+        >
+          https://docs.google.com/forms/d/e/1FAIpQLSc5I4N-7YOZR-8kHqhhnpBUHKKXIrTzs9kWDTc2G5fayZhKeg/viewform
+        </a>
+        <div class="manual-note">
+          Option 2 · Type this link manually <br />
+          Option 3 · Click the link above
+        </div>
+      </div>
+
+      <!-- CARD 2: Mobile Dev -->
+      <div class="card" id="card-mobile">
+        <div class="card-header">
+          <span class="course-tag">CS220</span>
+          <p class="card-title">Mobile Dev Final Project Evaluation</p>
+        </div>
+        <p class="group-line"><strong>Group 6</strong> — Cuya</p>
+
+        <div class="qr-wrap">
+          <div id="qr-mobile"></div>
+        </div>
+
+        <div class="options">Option 1 · Scan the QR code above</div>
+
+        <a
+          class="direct-link"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSdFe8yYYqqdZFdB2EnoNpsJMNoDiDK4FPqq3k-KPbIG9KSztA/viewform"
+          target="_blank"
+          rel="noopener"
+        >
+          https://docs.google.com/forms/d/e/1FAIpQLSdFe8yYYqqdZFdB2EnoNpsJMNoDiDK4FPqq3k-KPbIG9KSztA/viewform
+        </a>
+        <div class="manual-note">
+          Option 2 · Type this link manually <br />
+          Option 3 · Click the link above
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
